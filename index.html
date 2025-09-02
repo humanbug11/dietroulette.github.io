@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ダイエットルーレット</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>ダイエットルーレット</h1>
+
+        <!-- メニュー追加エリア -->
+        <div class="input-group">
+            <input type="text" id="new-item" placeholder="新しいダイエットメニューを入力..." class="text-black">
+            <button id="add-button" class="shadow-lg">追加</button>
+        </div>
+
+        <!-- メニューリスト -->
+        <div id="item-list" class="item-list">
+            <!-- JavaScriptでメニュー項目がここに追加されます -->
+        </div>
+
+        <!-- ルーレットボタン -->
+        <button id="spin-button" class="shadow-lg">ルーレットを回す！</button>
+
+        <!-- ルーレット結果表示エリア -->
+        <div id="result-box" class="relative">
+            <div id="spinning-items" class="absolute inset-0 flex flex-col justify-center items-center"></div>
+            <span id="initial-message" class="result-text">ルーレットを回してね！</span>
+        </div>
+
+        <!-- 記録ボタンセクション -->
+        <div id="record-section" class="hidden">
+            <button id="record-button" class="record-btn">記録する</button>
+        </div>
+
+        <!-- カレンダーセクション -->
+        <div id="calendar-container"></div>
+    </div>
+
+    <!-- カスタムメッセージボックス -->
+    <div id="custom-alert" class="hidden custom-modal">
+        <p id="alert-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
